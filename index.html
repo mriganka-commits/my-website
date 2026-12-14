@@ -1,119 +1,63 @@
 
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <meta name="google-site-verification" content="uoBiaAss0dbT76hY6tHB3JdvutoBI7MvIBBNg7E_FfY" />
-<title>My Digital World</title>
-
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MRIGANKA GAMES</title>
 <style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+*{box-sizing:border-box}
+body{
+ margin:0;min-height:100vh;
+ background:radial-gradient(circle at top,#20334c,#080d16 65%);
+ color:white;font-family:Arial,sans-serif;
+ display:flex;align-items:center;justify-content:center;
+ text-align:center;padding:20px;
 }
-
-body {
-    background: #080d19;
-    color: white;
-    font-family: Arial, sans-serif;
+.container{width:100%;max-width:850px}
+h1{font-size:clamp(35px,8vw,65px);margin:10px 0;letter-spacing:3px}
+p{color:#b6c5d8;font-size:17px}
+.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px;margin-top:40px}
+.card{
+ background:#172437;border:1px solid #344b67;
+ border-radius:22px;padding:30px 20px;
+ box-shadow:0 12px 30px #0005;
 }
-
-nav {
-    display: flex;
-    justify-content: space-between;
-    padding: 25px 8%;
-    border-bottom: 1px solid #263044;
+.emoji{font-size:65px}
+h2{margin:12px 0}
+.card p{font-size:14px}
+a{
+ display:block;margin-top:22px;padding:15px;
+ border-radius:12px;text-decoration:none;
+ background:linear-gradient(90deg,#087bce,#634bd4);
+ color:white;font-weight:bold;
 }
-
-.logo {
-    color: #00d9ff;
-    font-size: 24px;
-    font-weight: bold;
-}
-
-.hero {
-    min-height: 80vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    padding: 30px;
-}
-
-.hero p {
-    color: #aab6ca;
-    margin: 20px 0;
-}
-
-h1 {
-    font-size: clamp(38px, 7vw, 65px);
-    margin-top: 20px;
-}
-
-h1 span {
-    color: #00d9ff;
-}
-
-button {
-    background: #00d9ff;
-    color: #07101d;
-    border: none;
-    padding: 15px 30px;
-    border-radius: 30px;
-    font-size: 16px;
-    font-weight: bold;
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-button:hover {
-    transform: scale(1.08);
-    box-shadow: 0 0 25px #00d9ff;
-}
-
-footer {
-    text-align: center;
-    padding: 25px;
-    color: #718096;
-}
+a:hover{filter:brightness(1.2)}
+footer{margin-top:40px;color:#8193aa;font-size:12px}
 </style>
 </head>
-
 <body>
+<div class="container">
+<h1>MRIGANKA GAMES</h1>
+<p>THINK BIG. PLAY BIG. CREATE MORE.</p>
 
-<nav>
-    <div class="logo">MRIGANKA GAMES.</div>
-    <div>PORTFOLIO</div>
-</nav>
+<div class="games">
+<div class="card">
+<div class="emoji">🐍</div>
+<h2>Snake Game</h2>
+<p>Classic snake arcade challenge.</p>
+<a href="snake.html">PLAY SNAKE GAME</a>
+</div>
 
-<section class="hero">
+<div class="card">
+<div class="emoji">🏎️</div>
+<h2>Car Driving</h2>
+<p>Drive, steer, accelerate and avoid traffic.</p>
+<a href="car.html">PLAY CAR GAME</a>
+</div>
+</div>
 
-    <p>WELCOME TO MY DIGITAL WORLD</p>
-
-    <h1>Think Big.<br>
-    <span>Create More.</span></h1>
-
-    <p>My first personal website.
-    My creativity, my journey.</p>
-
-    <button onclick="welcome()">
-        <a href="snake.html" class="explore-btn">Explore My World</a>
-    </button>
-
-</section>
-
-<footer>
-    Created with passion | 2026
-</footer>
-
-<script>
-function welcome() {
-    alert("Welcome to my digital world!");
-}
-</script>
-
+<footer>© 2026 MRIGANKA GAMES</footer>
+</div>
 </body>
 </html>
-
